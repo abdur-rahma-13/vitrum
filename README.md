@@ -1,8 +1,8 @@
 # Vitrum
 
-<a href="https://github.com/abdur-rahma-13/vitrum/blob/main/vitrum-film.mp4"><img src="film.webp" alt="The Vitrum film" width="100%"></a>
+<img src="film.webp" alt="The Vitrum film" width="100%">
 
-<p align="center"><b><a href="https://github.com/abdur-rahma-13/vitrum/blob/main/vitrum-film.mp4">Watch the film with sound</a></b> (55 seconds)</p>
+<p align="center"><b><a href="https://github.com/abdur-rahma-13/vitrum/raw/main/vitrum-film.mp4">Download the film with sound</a></b> (55 seconds, 10 MB)</p>
 
 A liquid glass desktop for Windows 11: a top bar, a dock, a dashboard, a calendar and synced lyrics. Written in Rust, under 3 MB, and close to no processor time at rest.
 
