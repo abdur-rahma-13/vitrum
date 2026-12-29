@@ -2,7 +2,7 @@
 
 https://github.com/user-attachments/assets/b8cf95cb-579e-4b97-86d0-31f0b5ad350e
 
-A liquid glass desktop for Windows 11: a top bar, a dock, a dashboard, a calendar and synced lyrics. Written in Rust, under 3 MB, and close to no processor time at rest.
+A liquid glass desktop for Windows 11: a top bar, a task bar, a dashboard, a calendar and synced lyrics. Written in Rust, under 4 MB, and close to no processor time at rest.
 
 ## Get it
 
@@ -10,15 +10,15 @@ A liquid glass desktop for Windows 11: a top bar, a dock, a dashboard, a calenda
 
 Windows may say "Windows protected your PC", because the program is new and carries no paid certificate. Choose **More info**, then **Run anyway**. Vitrum updates itself from then on.
 
-![The dashboard, dock and bar](preview.png)
+![The dashboard, task bar and top bar](preview.png)
 
 ## Good to know
 
 - It hides the Windows taskbar while it runs, and brings it back when you quit or uninstall it.
-- Dashboard: the grid button at the top, or Ctrl+Alt+D. Settings and themes: the cog there.
-- Settings, Look: Glass or Minimal. Minimal brings a start menu, quick settings and one panel for calendar, music, timer and tasks.
-- Settings, Top bar: the bar can also share one row with the dock at the bottom. Settings, Colours: any colour for any part.
-- A hidden dock comes up when you touch the bottom edge of the screen.
+- Dashboard: the grid button at the top, or Ctrl+Alt+D. Settings: right-click the Start button in the task bar, or Ctrl+Alt+S on the empty desktop.
+- Settings show a live preview of your desktop. Click a part, change its size, colours, spacing, corners and more, and watch your desktop follow. Apply keeps it, closing without it takes everything back. Themes: Gloss and Minimal, or save your own.
+- Settings, Notch: music, tasks, calendar and notifications at the top of the screen. In quick settings, the arrows choose the speaker, the Wi-Fi network and the power mode.
+- A hidden task bar comes up when you touch the bottom edge of the screen.
 - Remove it like any other program, in Windows Settings under Apps.
 
 ## What goes online
@@ -30,4 +30,4 @@ Windows may say "Windows protected your PC", because the program is new and carr
 
 Made for 64-bit Windows 11. Windows 10 (2004 or later) may work but has not been tried.
 
-Music in the film: "Driving Ambition". Music and sound effects from [Mixkit](https://mixkit.co).
+Music in the film: "Driving Ambition". Music and sound effects from [Mixkit](https://mixkit.co). Icons: [Phosphor](https://phosphoricons.com), MIT licence.
